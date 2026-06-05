@@ -1,0 +1,14 @@
+# Library Student Management System
+# No external dependencies required - uses Python standard library only
+
+# Standard library modules used:
+# - sqlite3 (database)
+# - logging (logger)
+# - datetime (timestamps)
+# - os (file operations)
+# - json (data serialization)
+
+# Optional development dependencies:
+# pytest>=7.0  # For testing
+# black>=22.0  # For code formatting
+# flake8>=4.0  # For linting
